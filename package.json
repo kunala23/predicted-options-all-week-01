@@ -1,0 +1,1 @@
+{"description":"Defined-risk long-options paper bot for make.fun predicted-options-all-week-01 on predicted.gg","license":"MIT","name":"predicted-options-all-week-01","private":true,"scripts":{"bot":"node bot.mjs","bot:live":"node bot.mjs --live"},"type":"module","version":"1.0.0"}
